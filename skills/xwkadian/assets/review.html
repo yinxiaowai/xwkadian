@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cedar Shed · 逐帧审片</title>
+<style>body{margin:4vh auto;padding:0 4vw;max-width:1240px;background:#0c1017;color:#f6f0e8;font:15px/1.6 system-ui}h1{font:26px Georgia,serif;letter-spacing:.1em}main{display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:24px}video{display:block;width:100%;aspect-ratio:@@RATIO@@;max-height:72vh;object-fit:contain;background:#000}nav{max-height:60vh;overflow:auto}button,a{font:inherit;cursor:pointer;background:#1c212b;color:inherit;border:0;border-radius:5px;padding:6px 11px;text-decoration:none}nav button{width:100%;margin-bottom:3px;text-align:left}button:hover,button.on{background:#f1cd8d;color:#111}footer{display:flex;align-items:center;gap:7px;margin:13px 0;flex-wrap:wrap}output{color:#f1cd8d}#now{font-size:18px}a{margin-left:auto}@media(max-width:900px){main{grid-template-columns:1fr;gap:4px}nav{max-height:40vh}}</style>
+<h1>CEDAR SHED　逐帧审片</h1><main><section><video controls playsinline src="film.mp4" id="v"></video>
+<footer><button id="prev">−1 帧</button><button id="next">+1 帧</button><button id="slow">1×</button><output id="clock"></output><a href="cues.csv" download>卡点表 ↓</a></footer>
+<div id="now"></div></section><nav></nav></main><script>
+const rows=@@CUES@@,v=document.querySelector('video'),end=rows[rows.length-1][1],nav=document.querySelector('nav');
+let active=-1,frame=0;
+function show(f){
+ frame=Math.max(0,Math.min(end-1,f));document.querySelector('#clock').textContent='#'+frame+'　'+(frame/30).toFixed(2)+' s';
+ let k=rows.findIndex(([a,b])=>frame>=a&&frame<b);if(active===k)return;
+ active=k;[...nav.children].forEach((n,i)=>n.classList.toggle('on',i===k));
+ let n=nav.children[k];if(n){let d=n.getBoundingClientRect().top-nav.getBoundingClientRect().top;if(d<0||d+n.offsetHeight>nav.clientHeight)nav.scrollTop+=d-nav.clientHeight*.4}
+ document.querySelector('#now').textContent=rows[k][2]
+}
+function go(f){v.pause();show(f);v.currentTime=(frame+.2)/30}
+rows.forEach(([a,b,title])=>{let el=document.createElement('button');el.textContent=a+'–'+(b-1)+'　'+title;el.onclick=()=>go(a);nav.append(el)});
+document.querySelector('#prev').onclick=()=>go(frame-1);document.querySelector('#next').onclick=()=>go(frame+1);document.querySelector('#slow').onclick=e=>{v.playbackRate=v.playbackRate===1?.5:v.playbackRate===.5?.25:1;e.target.textContent=v.playbackRate+'×'};
+v.onseeked=()=>show(Math.floor(v.currentTime*30+.001));
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(frame+(e.key==='ArrowRight'?1:-1))}};
+function tick(){if(!v.paused&&!v.seeking)show(Math.floor(v.currentTime*30+.001));requestAnimationFrame(tick)}
+show(0);tick()</script></html>

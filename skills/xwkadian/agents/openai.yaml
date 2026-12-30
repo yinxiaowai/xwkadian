@@ -1,0 +1,4 @@
+interface:
+  display_name: "小歪卡点 · Cedar Shed 创意卡点视频"
+  short_description: "先分析上传音乐，计算镜头容量，再选片、分区、交替显色并核对音画"
+  default_prompt: "用 $xwkadian 先分析我提供的配乐，再从我的照片和视频中选片，按真实轮廓交替点亮并输出卡点视频。"
