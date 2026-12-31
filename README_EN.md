@@ -4,13 +4,17 @@
 
 ## [▶ Landscapes of China](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
-[![Play Shanhe China](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
+[![Play Landscapes of China](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
+
+**[▶ Play Landscapes of China](https://yinxiaowai.github.io/xwkadian/#shanhe)**　8 locations · 15.2 seconds
 
 Eight landscapes in 15.2 seconds. In the third shot, the steps and stone marker light up first. Watch the light move up the hillsides to the opening in the rock before the whole scene returns to color.
 
 ## [▶ My 2026 Travel Memories](https://yinxiaowai.github.io/xwkadian/#travel)
 
-[![Play My 2026 Travel Memories with sound](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+[![Play My 2026 Travel Memories](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+
+**[▶ Play My 2026 Travel Memories](https://yinxiaowai.github.io/xwkadian/#travel)**　10 travel photos · 15.2 seconds
 
 Ten travel photos cut to the same music. On the glass bridge, the traveler and her reflection light up first. The white railings on either side take turns on the next two beats. In the third photo, a textbook cover lights up just before the colorful hills behind it.
 

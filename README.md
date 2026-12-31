@@ -36,13 +36,17 @@ WaytoAGI 认证讲师 & 视频学社主理人 & AI工具测评专家
 
 ## [▶ 文旅风光｜山河中国](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
-[![点击播放山河中国，含声音](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
+[![点击播放《山河中国》](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
+
+**[▶ 播放《山河中国》](https://yinxiaowai.github.io/xwkadian/#shanhe)**　8 个景点 · 15.2 秒
 
 这一条我用了 8 张风景照。点开听第三镜的天门洞，第一下是石阶和石碑，下一拍换成左侧山坡。等右侧山坡和洞口依次亮过，整幅画面才恢复彩色。
 
 ## [▶ 旅行相册｜我的 2026 旅行记忆](https://yinxiaowai.github.io/xwkadian/#travel)
 
-[![点击播放我的 2026 旅行记忆，含声音](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+[![点击播放《我的 2026 旅行记忆》](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+
+**[▶ 播放《我的 2026 旅行记忆》](https://yinxiaowai.github.io/xwkadian/#travel)**　10 张旅行照片 · 15.2 秒
 
 同一段音乐，我又用 10 张旅行照片剪了一条。开头，玻璃桥上的背影和倒影先亮，两侧的白色栏杆跟着敲击声轮流亮起来。再看第三张，手里的英语课本先亮，下一拍，封面上的彩色山丘就出现在眼前。
 
