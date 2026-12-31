@@ -1,10 +1,18 @@
 # Xiaowai · Cedar Shed Beat-Synced Video Skill
 
-[中文](README.md) · [Play the sound-on example](https://yinxiaowai.github.io/xwkadian/#shanhe) · [Installation](INSTALL.md) · [Download v1.0.0](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip)
+[中文](README.md) · [Landscapes](https://yinxiaowai.github.io/xwkadian/#shanhe) · [Travel album](https://yinxiaowai.github.io/xwkadian/#travel) · [Installation](INSTALL.md) · [Download v1.0.1](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip)
+
+## [▶ Landscapes of China](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
 [![Play Shanhe China](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
-Follow the light as it moves from the steps to the hillsides and the opening in the rock. Each area follows a real contour. The full image returns at the end of each shot. [Watch the 15.2 second film](https://yinxiaowai.github.io/xwkadian/#shanhe) · [Credits](CREDITS.md)
+Eight landscapes in 15.2 seconds. In the third shot, the steps and stone marker light up first. Watch the light move up the hillsides to the opening in the rock before the whole scene returns to color.
+
+## [▶ My 2026 Travel Memories](https://yinxiaowai.github.io/xwkadian/#travel)
+
+[![Play My 2026 Travel Memories with sound](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+
+Ten travel photos cut to the same music. On the glass bridge, the traveler and her reflection light up first. The white railings on either side take turns on the next two beats. In the third photo, a textbook cover lights up just before the colorful hills behind it.
 
 ## Send this to your agent
 
@@ -16,7 +24,7 @@ Use an agent with vision, local file access and a shell. Rendering requires the 
 
 ## Bring your own music
 
-Attach a soundtrack or designate the audio from one video. Add photos, clips or both. The sound-on example and its music are separate from the installation. In Codex, try the following.
+Attach a soundtrack or designate the audio from one video. Add photos, clips or both. Both videos and their music are separate from the installation. In Codex, try the following.
 
 ```text
 $xwkadian Use my uploaded soundtrack and travel photos. Analyze the music, estimate the usable shot count, then choose the shots and their order. Keep the scenes text-free and end with “My 2026”.
@@ -26,7 +34,7 @@ $xwkadian Use my uploaded soundtrack and travel photos. Analyze the music, estim
 - Other tracks get a fresh analysis of accents, gaps, rapid hits and the ending. The reviewed timing determines capacity before selection.
 - The agent compares crops, selects meaningful segments, follows moving contours, checks small-screen visibility and audits the encoded file. Choose 16:9, 9:16 or portrait 3:4. Captions, signature and the one-second end card are optional.
 
-The example was created by AI 尹小歪 and features [Cedar Shed by Koloto](https://koloto.bandcamp.com/track/cedar-shed). No music rights are granted with installation. Use music appropriate to your intended use. [Questions about the example](https://github.com/yinxiaowai/xwkadian/issues).
+Both examples were created by AI 尹小歪 and feature [Cedar Shed by Koloto](https://koloto.bandcamp.com/track/cedar-shed). No music rights are granted with installation. Use music appropriate to your intended use. [Questions about the examples](https://github.com/yinxiaowai/xwkadian/issues).
 
 ## About AI 尹小歪
 

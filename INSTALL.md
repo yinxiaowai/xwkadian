@@ -18,7 +18,7 @@ python -X utf8 -B scripts/doctor.py
 python -X utf8 -B scripts/selftest.py
 ```
 
-可选依赖按任务启用。人物交互分割可用 onnxruntime 与 `scripts/segment.py --install` 下载约 183 MB 的 SAM2 权重。手写字稿模式需要 Playwright 与 Chromium，普通中文排字和片尾已带思源宋体。不要默认下载模型或浏览器。
+基础自检只确认运行环境和测试样例。制作时先读[逐图分割、修正与验收流程](skills/xwkadian/references/edges.md#逐层验收记录)。使用 object 或 hybrid 时，在实际剪辑环境安装 onnxruntime 并用 `python -B scripts/segment.py --install` 校验或下载约 183 MB 的 SAM 2 权重。先用本批素材试分割，再逐层复查。手写字稿模式需要 Playwright 与 Chromium，普通中文排字和片尾已带思源宋体。仅安装时不要默认下载模型或浏览器。
 
 ## 其他入口
 
@@ -38,4 +38,4 @@ $skill-installer 请安装 https://github.com/yinxiaowai/xwkadian/tree/main/skil
 
 ## English
 
-Install the entire [skills/xwkadian](skills/xwkadian) folder into your agent's skill directory. You can use its native GitHub installer, the [release ZIP](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip), or the CLI above. Use Python 3.10+ in a virtual environment with FFmpeg, ffprobe and libx264 on PATH. Run the three checks above from the installed directory. Bring your own soundtrack and photos or clips. The demo and recording are separate from the install. A host that cannot run local commands cannot render the MP4.
+Install the entire [skills/xwkadian](skills/xwkadian) folder into your agent's skill directory. You can use its native GitHub installer, the [release ZIP](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip), or the CLI above. Use Python 3.10+ in a virtual environment with FFmpeg, ffprobe and libx264 on PATH. Run the setup and checks above from the installed directory. For object or hybrid segmentation, install onnxruntime and run `python -B scripts/segment.py --install` in that environment. Test on a real crop and inspect every layer before rendering. Bring your own soundtrack and photos or clips. The demos and recording are separate from the install. A host that cannot run local commands cannot render the MP4.

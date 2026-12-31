@@ -1,6 +1,6 @@
 # 小歪卡点 · Cedar Shed 创意卡点视频
 
-[English](README_EN.md) · [播放《山河中国》](https://yinxiaowai.github.io/xwkadian/#shanhe) · [一句话安装](INSTALL.md) · [下载 v1.0.0](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip)
+[English](README_EN.md) · [文旅风光](https://yinxiaowai.github.io/xwkadian/#shanhe) · [旅行相册](https://yinxiaowai.github.io/xwkadian/#travel) · [一句话安装](INSTALL.md) · [下载 v1.0.1](https://github.com/yinxiaowai/xwkadian/releases/latest/download/xwkadian.zip)
 
 ## 作者介绍
 
@@ -34,13 +34,17 @@ WaytoAGI 认证讲师 & 视频学社主理人 & AI工具测评专家
 
 我的个人专栏：https://waytoagi.feishu.cn/wiki/Pddywh6NqiRKb4kaJBscAbf9nUA
 
-## 让照片里的景物跟着节奏轮流亮起来
+## [▶ 文旅风光｜山河中国](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
 [![点击播放山河中国，含声音](assets/images/shanhe.jpg)](https://yinxiaowai.github.io/xwkadian/#shanhe)
 
-**[▶ 播放《山河中国》有声演示](https://yinxiaowai.github.io/xwkadian/#shanhe)**　8 个景点 · 15.2 秒 · [画面来源](CREDITS.md)
+这一条我用了 8 张风景照。点开听第三镜的天门洞，第一下是石阶和石碑，下一拍换成左侧山坡。等右侧山坡和洞口依次亮过，整幅画面才恢复彩色。
 
-看第三镜的天门洞。第一下，石阶和石碑亮起来。下一拍，石阶暗下去，左侧山坡接上。等右侧山坡和洞口依次亮过，整幅画面才恢复彩色。换成旅行相册、校园、企业活动或者家人的照片，Agent 会根据每张图里实际出现的人和景重新设计。
+## [▶ 旅行相册｜我的 2026 旅行记忆](https://yinxiaowai.github.io/xwkadian/#travel)
+
+[![点击播放我的 2026 旅行记忆，含声音](assets/images/travel.jpg)](https://yinxiaowai.github.io/xwkadian/#travel)
+
+同一段音乐，我又用 10 张旅行照片剪了一条。开头，玻璃桥上的背影和倒影先亮，两侧的白色栏杆跟着敲击声轮流亮起来。再看第三张，手里的英语课本先亮，下一拍，封面上的彩色山丘就出现在眼前。
 
 ## 复制这一句给你的 AI Agent
 
@@ -75,4 +79,4 @@ $xwkadian 用我指定的活动视频里的音乐，配合另外这组照片做�
 
 ## 演示与音乐说明
 
-《山河中国》由 AI 尹小歪制作，示例配乐为 Koloto 的 [Cedar Shed](https://koloto.bandcamp.com/track/cedar-shed)，用于展示剪辑效果。音乐相关权利归相应权利人，安装本工具不包含音乐使用许可。请按自己的发布场景选择可用音源。若对展示内容有权利方面的疑问，可通过 [Issues](https://github.com/yinxiaowai/xwkadian/issues) 提供作品名称和相关页面，我会核实并处理。请勿公开上传个人证件或私人相册。
+《山河中国》和《我的 2026 旅行记忆》由 AI 尹小歪制作，示例配乐为 Koloto 的 [Cedar Shed](https://koloto.bandcamp.com/track/cedar-shed)，用于展示剪辑效果。音乐相关权利归相应权利人，安装本工具不包含音乐使用许可。请按自己的发布场景选择可用音源。若对展示内容有权利方面的疑问，可通过 [Issues](https://github.com/yinxiaowai/xwkadian/issues) 提供作品名称和相关页面，我会核实并处理。请勿公开上传个人证件或私人相册。

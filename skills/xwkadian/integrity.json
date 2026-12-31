@@ -9,14 +9,14 @@
   "assets/sources.csv": "810d97f679be9fc7c7eb6b95255f9b0548cbdab22f61a66f676f9e701e3bd014",
   "references/audio.md": "75e32a1e7267bec46805bd383c48201e964b33294d20d3f12b2fff13483164a0",
   "references/direction.md": "c0fbf1c9a7ea6b34ac79258f9ace369b116a32c284840a21d78cd09e7fd03bd5",
-  "references/edges.md": "4aba59c778995ab5176842b426a5784e9bfa891e8aa5e1a6f1249b9953d79e08",
+  "references/edges.md": "9dc1884d62859fa782e37091fe7165032fc36b8366eed6f97f83af93027b9a94",
   "references/framing.md": "1e8185f17b0e0d8e1a4cb8e972891ff6db8bee5c4481100bdd844eee4b8f699b",
   "references/ink-example.txt": "177f499f5b1cb21c3e122d74c9388247cb66854dd476c8b146fa5a4b9e350248",
-  "references/production.md": "1ccb5004900abcb528638fc1a369f086edf70d61fe52f9e79bbd7ef118ea5628",
+  "references/production.md": "d2f0ebb454cbdd8a9766180b4dbe18d2e2cfdbb31f287e09e550691f4b2f726b",
   "references/rhythm.md": "79e79795cd626837c6330420cf9495c5118824f0e2c05be8d2942999a5bc87e6",
   "references/subjects.md": "d95d37cae1654d9234d74ae3d52975faa84105533337093ccefdebf410ce6248",
   "references/type.md": "5db25d7b8a633b09d325053cccf9ab2693b75d5b9b3606492d23e798a3fab97a",
-  "references/video.md": "de0f2fe1971a716498d3707d0ab7dd916fe875163d97303c479dffaacc5ce49e",
+  "references/video.md": "43d4f02df2697860388ba52f548a4d4bc31f27394e2175eaf69baa1028cf8af0",
   "requirements.txt": "00e5f7175ee3ac9b64f32e51e094f0596cafeeafd16e1bcd1f286cb8db3b9016",
   "scripts/audio_source.py": "0ab728fb5fcd476e688bdba8686d00d2e2e46d60c4060fd61a9d2997fb12781d",
   "scripts/beatcheck.py": "e26469389d22bdaae3e0cd396843f06587933a9bde34a03786a4ae6d08e58b49",
@@ -38,5 +38,5 @@
   "scripts/sequence.py": "c0cddeb4afc1620110f7d18dd3c54ef948f6e409da2e7e64b18429e3d979f0b4",
   "scripts/timing.py": "87e8e27c0462222ea1274e077382a02b3b2d6e60b4f480b9957590567fc809f2",
   "scripts/track.py": "38f5509e66b17da9eb4bbc8f2cd4a3cdd73165229df11d85ac0c6a3121116360",
-  "SKILL.md": "0dfa6dfa44bb1f19bc8e8b7214878463fb281b6efb98f32403aef135e9c9211a"
+  "SKILL.md": "8ef2882ed2e4381c22c90988140d56ca827d14990dc7c8bab91347be744f30b3"
 }
